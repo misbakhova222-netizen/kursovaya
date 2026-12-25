@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+lightgbm>=4.3
+torch>=2.3
+onnx>=1.16
+onnxruntime>=1.18
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+streamlit>=1.33
+pyyaml
+matplotlib
+pytest
+httpx
+scipy
+seaborn

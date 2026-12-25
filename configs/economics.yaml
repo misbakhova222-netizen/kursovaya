@@ -1,0 +1,19 @@
+# !!! Значения из методических указаний (Приложение Д) — ПРИМЕР. Подставьте свои цены с источником и датой, например «DNS, 15.12.2026».
+horizon_years: 3
+life_years: 3
+capex: {server: 450000, periphery: 75000, network_storage: 60000, licenses: 0}
+power_kw: 0.7
+hours_per_year: 2000
+tariff_rub_kwh: 7.5
+maintenance_share: 0.08
+fte: 0.1
+salary_month: 180000
+social_rate: 0.302
+internet_backup: 60000
+cloud_local: 0
+train_cost: 2000
+queries_per_year: 200000
+api_price_rub: 2.0
+var_cost_local: 0.2
+# УСЛОВНЫЙ сценарий эффекта: числа ниже — мои допущения для иллюстрации, не факты. Обоснуйте или замените (выручка сети, доля потерь на 1 п.п. WAPE).
+effect: {annual_sales_rub: 50000000, loss_share_per_wape_pp: 0.004, wape_before_pp: 9.7, wape_after_pp: 8.0}

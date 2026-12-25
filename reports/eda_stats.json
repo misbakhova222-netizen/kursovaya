@@ -1,0 +1,20 @@
+{
+ "rows": 1017209,
+ "stores": 1115,
+ "date_min": "2013-01-01",
+ "date_max": "2015-07-31",
+ "closed_share_%": 16.99,
+ "zero_sales_when_open": 54,
+ "zero_sales_when_closed_share_%": 100.0,
+ "nan_share_%": {
+  "CompetitionDistance": 0.26,
+  "CompetitionOpenSinceMonth": 31.79,
+  "CompetitionOpenSinceYear": 31.79,
+  "Promo2SinceWeek": 49.94,
+  "Promo2SinceYear": 49.94,
+  "PromoInterval": 49.94
+ },
+ "promo_mean_uplift_%": 38.8,
+ "promo_mannwhitney_p": 0.0,
+ "corr_sales_customers": 0.824
+}

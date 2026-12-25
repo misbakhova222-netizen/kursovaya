@@ -1,0 +1,37 @@
+# Конфигурация экспериментов (сохраняется вместе с результатами — требование 3.3 методички)
+seed: 42
+horizon: 7            # прогноз на 7 дней вперёд; признаки из истории берутся не позднее D-7
+data_dir: data        # папка с train.csv и store.csv (Kaggle Rossmann)
+batch_size: 1024
+epochs: 25
+patience: 5
+experiments:
+  exp1_mlp_small:      # базовая нейросеть
+    hidden: [128, 64]
+    emb: {Store: 16, DayOfWeek: 4, StoreType: 2, Assortment: 2, StateHoliday: 2, Month: 4}
+    dropout: 0.1
+    batchnorm: false
+    loss: mse
+    lr: 0.001
+  exp2_mlp_bn:         # улучшенная: шире, BatchNorm, dropout, scheduler
+    hidden: [256, 128]
+    emb: {Store: 16, DayOfWeek: 4, StoreType: 2, Assortment: 2, StateHoliday: 2, Month: 4}
+    dropout: 0.2
+    batchnorm: true
+    loss: mse
+    lr: 0.001
+  exp3_mlp_deep_huber: # глубже + Huber (устойчивость к выбросам)
+    hidden: [512, 256, 128]
+    emb: {Store: 32, DayOfWeek: 8, StoreType: 4, Assortment: 4, StateHoliday: 4, Month: 8}
+    dropout: 0.3
+    batchnorm: true
+    loss: huber
+    lr: 0.0007
+  exp4_ablation_no_history:  # ablation: без признаков из истории продаж (lag_*, roll_*)
+    hidden: [256, 128]
+    emb: {Store: 16, DayOfWeek: 4, StoreType: 2, Assortment: 2, StateHoliday: 2, Month: 4}
+    dropout: 0.2
+    batchnorm: true
+    loss: mse
+    lr: 0.001
+    drop_history: true

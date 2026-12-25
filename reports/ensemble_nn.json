@@ -1,0 +1,26 @@
+{
+ "ensemble": {
+  "val_WAPE_%": 9.492826803276236,
+  "test_WAPE_%": 7.53784317763609,
+  "test_RMSE": 787.1454667009114,
+  "test_bias": 26.238127509844436
+ },
+ "lightgbm": {
+  "val_WAPE_%": 9.67291727318095,
+  "test_WAPE_%": 7.920655429378555,
+  "test_RMSE": 817.9819617159679
+ },
+ "test_WAPE_diff_ensemble_minus_lgb_pp": -0.3815886711410349,
+ "diff_ci95": [
+  -0.4385162954947127,
+  -0.3237232128406754
+ ],
+ "wins_on_val": true,
+ "wins_on_test": true,
+ "members": [
+  "mlp",
+  "nbeats_a",
+  "nbeats_b",
+  "nbeats_c"
+ ]
+}
